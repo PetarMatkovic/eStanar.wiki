@@ -1,3 +1,4 @@
-Welcome to the eStanar wiki!
+Oćemo tu vodit šta ćemo sljedeće?
+Ili u issues?
 
 
